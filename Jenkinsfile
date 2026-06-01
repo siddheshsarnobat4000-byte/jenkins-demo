@@ -10,7 +10,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/your-username/your-repo.git'
+                git 'https://github.com/siddheshsarnobat4000-byte/jenkins-demo.git',
+                branch 'master'
             }
         }
 
